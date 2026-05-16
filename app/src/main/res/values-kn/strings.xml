@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ಗ್ರಾಮ-ತ್ಯಾಜ್ಯ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="nav_map">ಲೈವ್ ಮ್ಯಾಪ್</string>
+    <string name="nav_report">ಕಪ್ಪು ಚುಕ್ಕೆ ವರದಿ</string>
+    <string name="nav_guide">ತ್ಯಾಜ್ಯ ಮಾರ್ಗದರ್ಶಿ</string>
+
+    <string name="title_waste_guide">ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="dry_waste">ಒಣ ಕಸ</string>
+    <string name="wet_waste">ಹಸಿ ಕಸ</string>
+    <string name="dry_waste_desc">ಕಾಗದ, ಪ್ಲಾಸ್ಟಿಕ್, ಲೋಹ, ಗಾಜು, ಇತ್ಯಾದಿ.</string>
+    <string name="wet_waste_desc">ಆಹಾರದ ತುಣುಕುಗಳು, ತರಕಾರಿ ಸಿಪ್ಪೆಗಳು, ಎಲೆಗಳು, ಇತ್ಯಾದಿ.</string>
+
+    <string name="report_blackspot">ಅಕ್ರಮ ಕಸ ಸುರಿಯುವುದನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="take_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="submit_report">ವರದಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="location_permission_denied">ಟ್ರಾಕ್ಟರ್ ಪತ್ತೆಹಚ್ಚಲು ಸ್ಥಳದ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="tractor_arrival_alert">ಟ್ರಾಕ್ಟರ್ ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ!</string>
+</resources>

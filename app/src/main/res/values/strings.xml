@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Grama-Waste Tracker</string>
+    <string name="nav_map">Live Map</string>
+    <string name="nav_report">Report Blackspot</string>
+    <string name="nav_guide">Waste Guide</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_history">History</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+
+    <string name="title_waste_guide">Waste Segregation Guide</string>
+    <string name="dry_waste">Dry Waste</string>
+    <string name="wet_waste">Wet Waste</string>
+    <string name="dry_waste_desc">Paper, plastic, metal, glass, etc.</string>
+    <string name="wet_waste_desc">Food scraps, vegetable peels, leaves, etc.</string>
+
+    <string name="report_blackspot">Report Illegal Dumping</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="location_permission_denied">Location permission is required to track the tractor.</string>
+    <string name="tractor_arrival_alert">The tractor is arriving soon!</string>
+
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="mobile">Mobile Number</string>
+    <string name="password">Password</string>
+    <string name="otp">Enter OTP</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="name">Full Name</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="use_mobile">Use Mobile instead</string>
+    <string name="use_email">Use Email instead</string>
+    <string name="splash_motto">Keeping our Grama Clean</string>
+    <string name="arrival_title">Tractor is Nearby!</string>
+    <string name="arrival_msg">The waste collection tractor is within 500 meters of your location. Please keep your waste ready.</string>
+    <string name="ok">OK</string>
+
+    <string name="logout">Logout</string>
+    <string name="my_reports">My Reports</string>
+    <string name="profile_settings">Profile Settings</string>
+</resources>
