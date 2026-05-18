@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grama-Waste Tracker</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6750A4;
+            --on-primary: #FFFFFF;
+            --surface: #FEF7FF;
+            --outline: #79747E;
+            --secondary: #625B71;
+            --background: #FFFBFE;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background-color: var(--background);
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .phone-container {
+            width: 360px;
+            height: 640px;
+            background: var(--surface);
+            border: 8px solid #333;
+            border-radius: 32px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Screen Styles */
+        .screen {
+            display: none;
+            flex-direction: column;
+            padding: 24px;
+            flex: 1;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .screen.active {
+            display: flex;
+        }
+
+        h1 { color: var(--primary); margin-bottom: 8px; font-size: 24px; }
+        p { color: var(--secondary); margin-bottom: 32px; font-size: 14px; }
+
+        /* Form Styles */
+        .input-group {
+            width: 100%;
+            margin-bottom: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--outline);
+            border-radius: 4px;
+            box-sizing: border-box;
+            background: transparent;
+        }
+
+        button.primary-btn {
+            background-color: var(--primary);
+            color: var(--on-primary);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 20px;
+            width: 100%;
+            cursor: pointer;
+            font-weight: 500;
+            margin-top: 12px;
+        }
+
+        .text-btn {
+            background: none;
+            border: none;
+            color: var(--primary);
+            margin-top: 16px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        /* Bottom Nav Bar */
+        .bottom-nav {
+            height: 80px;
+            background: #F3EDF7;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border-top: 1px solid #E6E0E9;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: var(--secondary);
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .nav-item.active { color: var(--primary); font-weight: bold; }
+        .nav-item i { margin-bottom: 4px; }
+    </style>
+</head>
+<body>
+
+<div class="phone-container">
+    <!-- Auth Screen -->
+    <div id="auth-screen" class="screen active">
+        <h1 id="auth-title">Login</h1>
+        <p id="auth-subtitle">Sign in with Phone Number</p>
+
+        <div class="input-group" id="name-field" style="display:none;">
+            <input type="text" placeholder="Full Name">
+        </div>
+        <div class="input-group">
+            <input type="text" placeholder="Mobile Number (+91)">
+        </div>
+        <div class="input-group">
+            <input type="password" placeholder="Password">
+        </div>
+
+        <button class="primary-btn" onclick="navigateTo('main-screen')">Continue</button>
+        
+        <button class="text-btn" onclick="toggleAuthMode()" id="toggle-btn">
+            Don't have an account? Sign Up
+        </button>
+    </div>
+
+    <!-- Main Screen (Mockup) -->
+    <div id="main-screen" class="screen">
+        <h1>Live Map</h1>
+        <div style="flex:1; width:100%; background:#e0e0e0; border-radius:12px; display:flex; align-items:center; justify-content:center;">
+            Map Placeholder
+        </div>
+        
+        <div class="bottom-nav" style="position:absolute; bottom:0; left:0; right:0;">
+            <div class="nav-item active"><i class="material-icons">location_on</i>Map</div>
+            <div class="nav-item"><i class="material-icons">delete</i>Report</div>
+            <div class="nav-item"><i class="material-icons">list</i>History</div>
+            <div class="nav-item"><i class="material-icons">star</i>Rank</div>
+            <div class="nav-item" onclick="navigateTo('auth-screen')"><i class="material-icons">person</i>Profile</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    let isLogin = true;
+
+    function toggleAuthMode() {
+        isLogin = !isLogin;
+        const title = document.getElementById('auth-title');
+        const toggleBtn = document.getElementById('toggle-btn');
+        const nameField = document.getElementById('name-field');
+
+        if (isLogin) {
+            title.innerText = 'Login';
+            toggleBtn.innerText = "Don't have an account? Sign Up";
+            nameField.style.display = 'none';
+        } else {
+            title.innerText = 'Create Account';
+            toggleBtn.innerText = 'Already have an account? Login';
+            nameField.style.display = 'block';
+        }
+    }
+
+    function navigateTo(screenId) {
+        document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+        document.getElementById(screenId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
